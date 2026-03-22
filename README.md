@@ -1,6 +1,6 @@
 # MS Disability Progression Prediction
 
-This repository contains the code and analysis for a PhD candidate assessment task.  
+This repository contains the code and analysis for a candidate assessment task.  
 The goal is to explore longitudinal clinical and MRI data from patients with multiple sclerosis (MS) and to build predictive models for disability progression.
 
 ## Project Overview
